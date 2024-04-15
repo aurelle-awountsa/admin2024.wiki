@@ -16,3 +16,5 @@ Générer le certificat `sudo certbot certonly --standalone -d vps-98cc71a8.vps.
 Lancer le serveur:
 Au premier lancement, j'ai reçue un avertissement qui indique de créer au moins un compte de messagerie pour démarrer Dovecot.Dovecot est un serveur IMAP et POP3 qui nécessite au moins un compte de messagerie configuré avant de pouvoir être démarré.
 ![image](https://github.com/siwar142001/dev3-2024/assets/64193958/8bc1df47-d455-4a96-aef1-b24ce78e5d3c)
+Ce problème nécessitait la création d'un utilisateur; chose faite, lorsque je relance de nouveau j'obtiens cette erreur <br>![image](https://github.com/siwar142001/dev3-2024/assets/64193958/7fd4ac14-37c8-4f36-8a71-49a0c9fa1cf4)
+
