@@ -12,3 +12,7 @@ wget "${DMS_GITHUB_URL}/mailserver.env"`
 Editez le fichier **mailserver.env** et mettre la variable SSL_TYPE à la valeur letsencrypt.<br>
 ![image](https://github.com/aurelle-awountsa/admin2024/assets/64193958/b362a1e4-9df2-42af-8038-067b73e9c104)
 # 1.3. Certificats TLS
+Générer le certificat `sudo certbot certonly --standalone -d vps-98cc71a8.vps.ovh.net`
+Lancer le serveur:
+Au premize lancement, j'ai reçue un avertissement qui indique de créer au moins un compte de messagerie pour démarrer Dovecot.Dovecot est un serveur IMAP et POP3 qui nécessite au moins un compte de messagerie configuré avant de pouvoir être démarré.
+![image](https://github.com/siwar142001/dev3-2024/assets/64193958/8bc1df47-d455-4a96-aef1-b24ce78e5d3c)
