@@ -27,3 +27,12 @@ Pour ce containeur, nous avons juste utiliser une image de php et installer mysq
 `
 FROM php:8.3-fpm
 RUN docker-php-ext-install mysqli`
+
+### Le containeur pour la DB
+Pour ce containeur, nous utilisons une image Mysql et il contient des fichier de configuration de notre base de données et les fichier de création nécessaire au remplissage de la base de données.
+
+### Docker compose
+
+Afin de lancer simulatanément ces containeurs, nous avons mis en place un fichier docker compose nommé **docker-compose.yaml**
+![image](https://github.com/siwar142001/dev3-2024/assets/64193958/d250baca-5009-4e21-993f-9ce726388fd2)
+Notre site web est accécible via le lien [www.l2-8.ephec-ti.be/](http://www.l2-8.ephec-ti.be/)
