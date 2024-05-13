@@ -7,5 +7,9 @@ Le resultat de la commande ` time wget -r http://localhost:80/` pour mesurer le 
 ![image](https://github.com/siwar142001/dev3-2024/assets/64193958/1f9ff8cc-2075-4ff2-a024-0f8fd8815f1a)
 
 ### Augmentez le nombre de replicas
+Une fois le nombre de replicas ajouté ayu docker-compose.yaml, en relancant la commande ` time wget -r http://localhost:80/` nous obtenons ceci.
+![image](https://github.com/aurelle-awountsa/admin2024/assets/64193958/301a0cda-fd43-418b-bacf-98ead99d4d67).
 
- 
+Afin que le docker-compose.yml soit compatible avec stack, il est impératif de le modifier et nous avons lle resultat suivant:
+
+![image](https://github.com/siwar142001/dev3-2024/assets/64193958/1f42053e-fdb3-4827-9250-078aae4f8362)
