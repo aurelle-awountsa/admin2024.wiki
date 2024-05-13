@@ -58,4 +58,6 @@ Une fois le fichier modifier et compatible avec le stack, je le lance avec la co
       - redis
     deploy:
       replicas:5```
+Une fois cette étape faite, une lenteur s'est observé au niveau du vps empchant la connexion au vps.
+Solution
 ## 2. Mise en place d'une cache
