@@ -25,5 +25,11 @@ Oui il se compose de 2 partie encadrée chacune par `-----BEGIN CERTIFICATE-----
 5. Où sont stockés les fichiers du certificat et de la clé privée générées par certbot?
 ![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/4fae9bb1-c1dd-4538-9787-b179556b55e9)
 
-
+## Obtention manuelle d’un certificat pour le domaine
+Afin d'obtenir le certificat wildcard en exécutant la commande suivante` sudo certbot certonly --manual --preferred-challenges=dns --email tillyaurelle1@gmail.com --agree-tos -d \*.l2-8.ephec-ti.be`, il s'est produit cette erreur 
+![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/7cead077-e65c-42d9-9e55-73ada5311e77)
+ce qui a interrompu cerbots mais apres avoir editer le fichier de zone de notre DNS et d'y ajouter la resource reccord **TXT**, nous avons vérifier avec la commande `dig TXT _acme-challenge.l2-8.ephec-ti.be`
+![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/39117ef3-4246-4356-a980-0c8bac539e5d)
+Nous avons à présent un serveur web scurisé.
+![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/adc41f7b-18e6-46d5-b1b5-eb94ba1a1a63)
 
