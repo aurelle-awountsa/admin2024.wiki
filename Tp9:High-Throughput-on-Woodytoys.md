@@ -49,7 +49,17 @@ Une fois le fichier modifier et compatible avec le stack, je le lance avec la co
 après avoir modifier le backend et le docker compose, en observant les 2 images qui correspondent respectivement avant et après redis on observe une amélioration de 2 secondes
 
 ![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/32319322-720e-4854-a83b-bfed60356fee)
-![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/8a67b285-ee3c-4b53-998f-1431f35f132d)
+![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/fc4f38af-ea7c-4fb0-9722-635de642c92d)
 
 ## CDN
 
+![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/d309f19f-53e3-4203-98c8-ac4b8c495dcb)
+![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/c9d67d49-6cf5-413d-9ed8-6dd16adab60d)
+![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/e5c4003a-ce53-41c9-b1a6-6b8548e1b48f)
+## Database
+#### Mise en cache des données
+* **Avantage** l'utilisation d'une cache permet d'optimiser l'utilisation des pages web, elle garde en mémoire des données qui faciliteront l'accès lors de vos prochaines visites sur un site et reduit ainsi le temps de réponse du site et évite n accès repétitif à la base de données.
+
+* **Invonvénient** La mise en cache peut entraîner des problèmes de cohérence des données si elle n'est pas correctement gérée, elle risque ne pas être sychrone avec la base de données principale ce qui constitu un problème pour l'utilisateur
+
+* **Particularité**  Les stratégies de remplacement sont nécessaires lorsque la mémoire cache atteint sa capacité maximale. Elles déterminent quelles données doivent être éliminées de la cache pour permettre l'ajout de nouvelles données.
