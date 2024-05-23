@@ -11,53 +11,45 @@ Une fois le nombre de replicas ajouté ayu docker-compose.yaml, en relancant la 
 ![image](https://github.com/aurelle-awountsa/admin2024/assets/64193958/301a0cda-fd43-418b-bacf-98ead99d4d67).
 
 Afin que le docker-compose.yml soit compatible avec stack, il est impératif de le modifier et nous avons lle resultat suivant:
-```version: "3.9"
+```
+
+version: "3.9"
 
 services:
   db:
-    image: mysql:latest
+    image: daat007/woody_database:latest
     cap_add:
       - SYS_NICE
-    restart: always
     environment:
       - MYSQL_DATABASE=woody
       - MYSQL_ROOT_PASSWORD=pass
-
-  redis:
-    image: redis:latest
     ports:
-      - "6379:6379"
-    restart: always
+      - '3306:3306'
 
   api:
-    image: services_api
-    restart: always
-    depends_on:
-      - db
-      - redis
+    image: daat007/woody_api:latest
+    deploy:
+      replicas: 2
 
   front:
-    image: services_front
+    image: daat007/woody_front:latest
 
   reverse:
-    image: services_reverse
+    image: daat007/woody_rp:latest
     ports:
       - "80:8080"
     depends_on:
       - front
       - api
+
 ```
 Une fois le fichier modifier et compatible avec le stack, je le lance avec la commande ` docker stack deploy -c docker-compose.yml l2-8_stack`
-![image](https://github.com/siwar142001/dev3-2024/assets/64193958/1f42053e-fdb3-4827-9250-078aae4f8362)
-
-``` api:
-    image: services_api
-    restart: always
-    depends_on:
-      - db
-      - redis
-    deploy:
-      replicas:5```
-Une fois cette étape faite, une lenteur s'est observé au niveau du vps empchant la connexion au vps.
-Solution
+![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/f04255ce-9d98-40ba-aaa0-9e4e01598316)
 ## 2. Mise en place d'une cache
+après avoir modifier le backend et le docker compose, en observant les 2 images qui correspondent respectivement avant et après redis on observe une amélioration de 2 secondes
+
+![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/32319322-720e-4854-a83b-bfed60356fee)
+![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/8a67b285-ee3c-4b53-998f-1431f35f132d)
+
+## CDN
+
