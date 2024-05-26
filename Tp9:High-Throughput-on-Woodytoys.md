@@ -34,11 +34,15 @@ services:
 
   front:
     image: daat007/woody_front:latest
-
+  redis:
+    image: redis:latest
+    ports:
+      - "6379:6379"
+    restart: always
   reverse:
     image: daat007/woody_rp:latest
     ports:
-      - "80:8080"
+      - "8080:8080"
     depends_on:
       - front
       - api
