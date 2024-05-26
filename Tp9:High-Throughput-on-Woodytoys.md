@@ -4,11 +4,12 @@ Ensuite, nous avons lancé la commande `docker compose up --build` afin de recon
 ### Identification des limitations
 Le resultat de la commande ` time wget -r http://localhost:80/` pour mesurer le temps nécessaire pour récupérer de manière récursive toutes les ressources accessibles à partir de l'URL  http://localhost:80/, en utilisant le programme **wget** <br/><br/>
 
-![image](https://github.com/siwar142001/dev3-2024/assets/64193958/1f9ff8cc-2075-4ff2-a024-0f8fd8815f1a)
+![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/858c9d40-926f-489d-a618-ae0098a0ac61)
+![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/5da7df44-0b18-4b97-893a-2db1e74985b9)
 
 ### Augmentez le nombre de replicas
 Une fois le nombre de replicas ajouté ayu docker-compose.yaml, en relancant la commande ` time wget -r http://localhost:80/` nous obtenons ceci.
-![image](https://github.com/aurelle-awountsa/admin2024/assets/64193958/301a0cda-fd43-418b-bacf-98ead99d4d67).
+![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/2e73c466-5d54-4922-92f3-ca2db283cfd1)
 
 Afin que le docker-compose.yml soit compatible avec stack, il est impératif de le modifier et nous avons lle resultat suivant:
 ```
@@ -56,6 +57,8 @@ après avoir modifier le backend et le docker compose, en observant les 2 images
 ![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/d309f19f-53e3-4203-98c8-ac4b8c495dcb)
 ![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/c9d67d49-6cf5-413d-9ed8-6dd16adab60d)
 ![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/e5c4003a-ce53-41c9-b1a6-6b8548e1b48f)
+![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/19aed8e5-1a1e-4077-af59-09ab41ffe417)
+
 ## Database
 #### Mise en cache des données
 * **Avantage** l'utilisation d'une cache permet d'optimiser l'utilisation des pages web, elle garde en mémoire des données qui faciliteront l'accès lors de vos prochaines visites sur un site et reduit ainsi le temps de réponse du site et évite n accès repétitif à la base de données.
