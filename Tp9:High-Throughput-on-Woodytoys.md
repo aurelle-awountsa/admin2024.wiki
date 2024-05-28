@@ -55,6 +55,8 @@ après avoir modifier le backend et le docker compose, en observant les 2 images
 
 ![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/32319322-720e-4854-a83b-bfed60356fee)
 ![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/fc4f38af-ea7c-4fb0-9722-635de642c92d)
+![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/9dd4c523-63e8-4879-85ad-b554389f6ec5)
+
 
 ## CDN
 
