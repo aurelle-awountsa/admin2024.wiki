@@ -52,8 +52,7 @@ Werkzeug==2.0.2
 redis
 ```
 
-```//compose.yml
-
+```
 version: "3.9"
 
 services:
@@ -96,9 +95,9 @@ services:
     deploy:
       replicas: 1
       restart_policy:
-        condition: on-failure```
-
-![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/6a0c4e41-d522-457d-88b7-291faeeb82b7)
+        condition: on-failure
+```
+![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/66023fd7-205c-44c4-bffe-c42f4fa1ed79)
 
 ## Communication Assynchrone
 Dans le cadre de ce TP, nous allons utiliser RabbitMQ, qui est un service de messagerie basé sur des files d’attente: des (micro)service peuvent envoyer des messages et d’autres peuvent venir lire ses messages (pour faire des choses en fonction).
