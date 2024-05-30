@@ -98,5 +98,37 @@ Les attaques par déni de service (DoS) sont conçues pour submerger les ressour
 
 - **Mise à jour régulière des systèmes et des logiciels :** Les mises à jour régulières des systèmes et des logiciels peuvent aider à éliminer les vulnérabilités connues et à réduire les risques d’attaques.
 ## Gestion des risques résiduels et procédures de détection/réaction/récupération
+La gestion des risques résiduels implique l'acceptation, la mitigation ou le transfert des risques qui subsistent après que toutes les mesures de contrôle préventives ont été mises en place. Voici quelques approches spécifiques :
+
+1. Acceptation des Risques:
+* Critère d'Acceptation : Déterminer un seuil de risque acceptable pour l'entreprise. Si le risque résiduel est inférieur à ce seuil, il peut être accepté.
+* Surveillance Continue : Même les risques acceptés nécessitent une surveillance pour s'assurer qu'ils restent dans les limites acceptables.
+2. Mitigation Supplémentaire:
+* Renforcement des Contrôles : Améliorer les mesures de sécurité existantes, comme renforcer les politiques de mots de passe ou augmenter la redondance des systèmes critiques.
+* Formation et Sensibilisation : Continuer à former le personnel sur les meilleures pratiques de sécurité et les menaces émergentes.
+3. Transfert des Risques:
+* Assurances : Souscrire une assurance contre les cyberattaques peut aider à gérer les impacts financiers des incidents de sécurité.
+* Outsourcing : Externaliser certaines fonctions à des tiers spécialisés pour réduire l'exposition aux risques.
+### Procédures de Détection, Réaction et Récupération
+1. Détection:
+* Surveillance des Systèmes : Utiliser des outils de surveillance réseau et des solutions SIEM (Security Information and Event Management) pour détecter les activités suspectes en temps réel.
+* Tests de Pénétration et Audits Réguliers : Réaliser périodiquement des tests de sécurité pour identifier et corriger les vulnérabilités.
+2. Réaction:
+* Plan de Réponse aux Incidents : Développer et maintenir un plan détaillé qui définit les rôles et les responsabilités, les procédures de communication et les étapes à suivre en cas d'incident.
+* Équipes d'Intervention : Constituer des équipes spécialisées prêtes à intervenir rapidement pour contenir et éliminer les menaces.
+3. Récupération:
+* Plans de Continuité des Activités et de Reprise après Sinistre : Préparer des plans pour assurer une reprise rapide et efficace des opérations après un incident, minimisant ainsi l'interruption des activités.
+* Sauvegardes Régulières : Mettre en place une politique de sauvegardes fréquentes et testées pour pouvoir restaurer rapidement les données en cas de perte.
+4. Revues Post-Incident:
+* Analyse des Causes Profondes : Après un incident, conduire une analyse pour identifier les causes profondes et ajuster les politiques de sécurité pour prévenir les incidents futurs.
+* Mise à jour des Plans de Réponse : Réviser et améliorer continuellement les plans de réponse aux incidents et de reprise après sinistre basés sur les leçons apprises.
 ## Amélioration de l'infrastructure
-## Conclusion
+1. Load balancing
+La répartition de charge, ou en anglais load balancing, est une technique utilisée pour répartir uniformément les charges de travail sur plusieurs serveurs. Ce qui en cas d'indisponibilité d'un serveur, renvera la charge à(aux) l'autre(s) serveurs en attendant que l'autre soit disponible. 
+2. Backup de la DB
+La prévention contre l’indisponibilité des données passe par la mise en place d’une solution de backup permet de:
+* Garantir la persistance des données en plaçant les fichiers de la DB dans un volume. Les données resteront donc stockées sur l’hôte même en cas de suppression du container.
+* D’exporter les données depuis le container vers un fichier sur l’hôte, à des fins de backup
+
+3. Documentation et Formation
+Documenter chaque étape du processus d'amélioration est essentiel pour maintenir la cohérence et faciliter l'orientation des nouvelles recrues. La documentation détaillée aide également lors des audits de conformité et des revues de sécurité. Parallèlement, une formation régulière et mise à jour du personnel assure que l'équipe reste compétente face aux nouveaux défis de sécurité.
