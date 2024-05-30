@@ -102,6 +102,9 @@ L'erreur **_socket.gaierror: [Errno -2] Name or service not known_** indique que
 `
 ## Correction du problème et validation de la solution
 
-En changeant host='rabbitmq' et en utilisant l' adresse IP du conteneur docker Rabbitmq (dans mon cas, docker inspect rabbitmq),j'ai pu obtenir cette adresse IP et relancé la commande `python3 consumer.py`.
+En changeant host='rabbitmq' et en utilisant l' adresse IP du conteneur 172.17.0.2
+docker Rabbitmq (dans mon cas, docker inspect rabbitmq),j'ai pu obtenir cette adresse IP et relancé la commande `python3 consumer.py`.
+le problème a été résolu
 
 ## La conclusion
+En conclusion, l'erreur était dû à une erreur de configuration et la connexion de pouvait pas s'établir car rabbitmq n'était pas reconnu et en changeant par l'adresse ip du container existant, la connexion a pu être établiet le problème a été résolu.
