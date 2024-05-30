@@ -108,3 +108,31 @@ le problème a été résolu
 
 ## La conclusion
 En conclusion, l'erreur était dû à une erreur de configuration et la connexion de pouvait pas s'établir car rabbitmq n'était pas reconnu et en changeant par l'adresse ip du container existant, la connexion a pu être établiet le problème a été résolu.
+```
+
+
+import pika
+import os
+
+
+def on_message_received(ch, method, properties, body):
+    print(f"received new message: {body}")
+    os.system('touch test.aa')
+
+connection_parameters = pika.ConnectionParameters('172.17.0.2
+')
+
+connection = pika.BlockingConnection(connection_parameters)
+
+channel = connection.channel()
+
+channel.queue_declare(queue='letterbox')
+
+channel.basic_consume(queue='letterbox',
+                      on_message_callback=on_message_received,
+                      auto_ack=True)
+
+
+print("starting consuming")
+channel.start_consuming()
+```
