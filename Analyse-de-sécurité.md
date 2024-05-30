@@ -132,3 +132,17 @@ La prévention contre l’indisponibilité des données passe par la mise en pla
 
 3. Documentation et Formation
 Documenter chaque étape du processus d'amélioration est essentiel pour maintenir la cohérence et faciliter l'orientation des nouvelles recrues. La documentation détaillée aide également lors des audits de conformité et des revues de sécurité. Parallèlement, une formation régulière et mise à jour du personnel assure que l'équipe reste compétente face aux nouveaux défis de sécurité.
+
+## Biographie
+1. https://www.youtube.com/watch?v=yUbWY5qbkI4t=12s
+2. ChatGpt
+3. https://fr.wikipedia.org/wiki/Attaquedel
+4. https://moodle.ephec.be/mod/book/view.php?id=335557chapterid=76304
+5. https://www.informatique-mania.com/linformatique/inondation-mac/?utmcontent =
+cmp − true
+6. https://community.fs.com/fr/blog/what-is-dhcp-snooping-and-how-it-works.html
+7. https://help.eset.com/glossary/fr-FR/arppoisoning.html
+8. https://nordvpn.com/fr/blog/macflooding/: :text=In
+9. https://moodle.ephec.be/mod/book/view.php?id=335557chapterid=76304
+10. https://moodle.ephec.be/course/view.php?id=17707
+11. https://www.lemagit.fr/definition/Load-balancer-repartition-de-charge
