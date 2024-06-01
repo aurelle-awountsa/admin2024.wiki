@@ -21,8 +21,7 @@ C'est le premier élément auquel il faut porté une attention particuliere car 
 * #### Le serveur mail qui va être utilisé pour la communication dans l'entreprise
 
 Le schéma ci dessous représente l'infrastructure du réseau.
-![image](https://github.com/siwar142001/dev3-2024/assets/64193958/9cc2022f-8dd9-49b4-b250-529f18ac3ca2)
-
+![20240601_020908](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/96098e94-56a2-415a-a00f-cf13b8b745a0)
 Sur ce schema, nous avons les différents services qui se trouvent dans notre VPS ; nous remarquons que certains serveurs tels que le serveur Web , le serveur DNS et le serveur Mail se trouve dans une DMZ pour des raisons de sécurité car ces serveurs sont accéssibles publiquement. Nous remarquons aussi que la DB est dans une autre zone car elle contient des données sensibles et ne peut être placée en DMZ encore moins dans la zone interne car en cas d'attaque de la cette derniere, la DB elle aussi sera impactée.
 ## Vunérabilités et menaces
 Nous parlons de vulnérabilité et d'exploitation lorsqu'il y a des enjeux exploitables et nous allons listés les différents enjeux exploitables dans un sytème réseau.
