@@ -12,8 +12,10 @@ wget "${DMS_GITHUB_URL}/mailserver.env"`
 Editez le fichier **mailserver.env** et mettre la variable SSL_TYPE à la valeur letsencrypt.<br>
 ![image](https://github.com/aurelle-awountsa/admin2024/assets/64193958/b362a1e4-9df2-42af-8038-067b73e9c104)
 ## 1.3. Certificats TLS
-Générer le certificat `sudo certbot --nginx -d mail.l2-8.ephec-ti.be`
-Lancer le serveur:
-![image](https://github.com/HaAymar/Admin-R-seau-2-2022-2023/assets/64193958/26bceae1-5149-472d-8cb4-1d27636fda68)
+Générer le certificat `sudo certbot certonly --standalone -d mail.l2-8.ephec-ti.be`
+![image](https://github.com/user-attachments/assets/7f98f4bb-da56-4492-b0fe-da56a9d20ef8)
 ## 1.4. Demarrage et test du serveur
+![image](https://github.com/user-attachments/assets/6dbea373-a675-4790-b221-af2ad5a8d346)
+![image](https://github.com/user-attachments/assets/393f0ee9-ef3c-4771-85a3-2d4c287cdef3)
+
 
