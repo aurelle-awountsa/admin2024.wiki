@@ -16,6 +16,18 @@ Générer le certificat `sudo certbot certonly --standalone -d mail.l2-8.ephec-t
 ![image](https://github.com/user-attachments/assets/7f98f4bb-da56-4492-b0fe-da56a9d20ef8)
 ## 1.4. Demarrage et test du serveur
 ![image](https://github.com/user-attachments/assets/6dbea373-a675-4790-b221-af2ad5a8d346)
-![image](https://github.com/user-attachments/assets/393f0ee9-ef3c-4771-85a3-2d4c287cdef3)
+![image](https://github.com/user-attachments/assets/393f0ee9-ef3c-4771-85a3-2d4c287cdef3)</br>
+##### Tester la connexion TLS:  openssl s_client -connect mail.l2-8.ephec-ti.be:587 -starttls smtp
+![image](https://github.com/user-attachments/assets/e960486b-7c04-4ad9-b312-92f09d6effae)
 
+Lors du démarrage, le serveur mail va demander la configuration d’une première adresse mail endéans les deux minutes.
+![image](https://github.com/user-attachments/assets/14b27ecf-aa42-4691-a9f6-584bb7775330)
+Cela peut se faire via la commande : docker exec -ti \mailserver setup email add user@example.com
+
+### Tester l'envoie des message
+* En interne 
+![image](https://github.com/user-attachments/assets/bc039deb-33b9-4033-8a20-aba2c752e66e)
+* En externe
+On recoit un mail nous disant que le mail ne peut être délivré
+![image](https://github.com/user-attachments/assets/2e17fd24-17b6-42f3-a0e9-32f83d84775a)
 
